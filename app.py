@@ -5,6 +5,7 @@ import os
 from flask import Flask, render_template, request, redirect, url_for, g, session
 
 app = Flask(name)
+# Секретний ключ Flask використовується для захисту сесій.
 app.secret_key = 'super-secret-key-for-pet-project'
 app.config['DATABASE'] = 'app.db'
 
